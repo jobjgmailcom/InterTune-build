@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The release carries the .personal suffix, so its provider authority has that name too. -->
+    <string name="system_search_authority" translatable="false">dev.skye.intertune.personal.systemsearch</string>
+</resources>
